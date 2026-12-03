@@ -1,13 +1,7 @@
 "use client";
 
 import { useState } from "react";
-
-interface GeneratedContent {
-  titles: string[];
-  description: string;
-  hashtags: string[];
-  keywords: string[];
-}
+import type { GeneratedContent } from "@/types"
 
 export default function Home() {
   const [contentType, setContentType] = useState<"song" | "film">("song");
